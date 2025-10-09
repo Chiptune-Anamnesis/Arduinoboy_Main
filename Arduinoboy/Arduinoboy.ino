@@ -10,7 +10,7 @@
  ***************************************************************************
  ***************************************************************************
  *                                                                         *
- * Version: 1.3.5                                                          *
+ * Version: 1.3.6                                                          *
  * Date:    July 17 2025                                                   *
  * Name:    tstirrat / crunchypotato                                       *
  * Original Creator:    Timothy Lamb                                       *
@@ -195,7 +195,7 @@ int pinGBSerialOut = A1;    // Analog In 1 - serial data to gameboy
 int pinGBSerialIn  = A2;    // Analog In 2 - serial data from gameboy
 int pinMidiInputPower = 4; // power pin for midi input opto-isolator
 int pinStatusLed = 10; // Status LED
-int pinLeds[] = {9,8,7,6,5,10}; // LED Pins
+int pinLeds[] = {5,6,7,8,9,10}; // LED Pins
 int pinButtonMode = 3; //toggle button for selecting the mode
 
 HardwareSerial *serial = &Serial1;
